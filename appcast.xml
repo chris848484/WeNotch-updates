@@ -8,8 +8,7 @@
       <sparkle:version>1.9.0</sparkle:version>
       <sparkle:shortVersionString>1.9.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>�� 자동 업데이트가 생겼습니다. 하루에 한 번 새 버전을 확인하고, 있으면 설치할지 묻습니다. 메뉴 막대의 WeNotch 아이콘 → 업데이트 확인… 으로 바로 확인할 수도 있습니다.</li>
-<li>�� 설정 → 기타에서 자동 확인을 끄고 켭니다.</li></ul>]]></description>
+      <description><![CDATA[<ul><li>ìë ìë°ì´í¸ê° ìê²¼ìµëë¤. íë£¨ì í ë² ì ë²ì ì íì¸íê³ , ìì¼ë©´ ì¤ì¹í ì§ ë¬»ìµëë¤. ë©ë´ ë§ëì WeNotch ìì´ì½ â ìë°ì´í¸ íì¸â¦ ì¼ë¡ ë°ë¡ íì¸í  ìë ììµëë¤.</li><li>ì¤ì  â ê¸°íìì ìë íì¸ì ëê³  ì¼­ëë¤.</li></ul>]]></description>
       <enclosure url="https://github.com/chris848484/WeNotch-updates/releases/download/v1.9.0/WeNotch-1.9.0.zip" type="application/octet-stream" sparkle:edSignature="pKN7JPJThwiiO33v/E7IeQ83gj5NM5Xd33ye292xZX0nJaoTK7176/mblpRCI/OWQKam4nE8QSU5zsRiDusyCg==" length="4774520"/>
     </item>
   </channel>
