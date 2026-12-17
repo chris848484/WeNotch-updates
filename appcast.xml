@@ -3,13 +3,13 @@
   <channel>
     <title>WeNotch</title>
     <item>
-      <title>WeNotch 1.10.0</title>
-      <pubDate>Tue, 15 Dec 2026 06:02:05 +0000</pubDate>
-      <sparkle:version>1.10.0</sparkle:version>
-      <sparkle:shortVersionString>1.10.0</sparkle:shortVersionString>
+      <title>WeNotch 1.11.0</title>
+      <pubDate>Thu, 17 Dec 2026 05:56:44 +0000</pubDate>
+      <sparkle:version>1.11.0</sparkle:version>
+      <sparkle:shortVersionString>1.11.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>한눈에 패널에 계산기와 이모지·기호 모듈을 넣을 수 있습니다. 편집 모드에서 빈 칸의 + 를 눌러 고르세요. 서브 독의 계산기·이모지 칸과 값을 함께 씁니다.</li><li>한눈에 패널의 계산기를 누르면 키보드 입력이 계산기로 갑니다(빠른 메모와 함께 놓여 있을 때).</li></ul>]]></description>
-      <enclosure url="https://github.com/chris848484/WeNotch-updates/releases/download/v1.10.0/WeNotch-1.10.0.zip" type="application/octet-stream" sparkle:edSignature="+le3FW2aTm2nPXjnR/EaaGOHZmEYr62Db98zPZK56xTEFiU59JVuOM6ldxQtVovIUTP3kiB8ntXkHeMa3JE+Aw==" length="4785375"/>
+      <description><![CDATA[<ul><li>한눈에 패널에 사진 모듈을 넣을 수 있습니다. 편집 모드에서 빈 칸의 + 를 눌러 '사진'을 넣고 원하는 사진을 고르세요. 사진 위의 … 버튼이나 우클릭으로 바꾸거나 뺍니다.</li><li>한눈에 패널의 달력에서 날짜를 누르면 일정 모듈에 그날의 일정이 보입니다.</li></ul>]]></description>
+      <enclosure url="https://github.com/chris848484/WeNotch-updates/releases/download/v1.11.0/WeNotch-1.11.0.zip" type="application/octet-stream" sparkle:edSignature="lNEieC1NkeKkGvtDG6Y0CThe5FhIPuzm0MzogxRMWiJy1h2iARtxM7rEChgxu+54jRvQkiImptySKrGPmsCtCQ==" length="4841953"/>
     </item>
   </channel>
 </rss>
